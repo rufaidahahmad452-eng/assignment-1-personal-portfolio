@@ -1,0 +1,164 @@
+body{
+    background-color: rgb(230, 223, 223);
+}
+/*Header*/
+.header{
+    background-color: rgb(60, 60, 145);
+    text-align: center;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 25px;
+    margin: 20px;
+}
+.header a{
+    color: white;
+    display: inline-block;
+    border-radius: 20px;
+}
+a button{
+    background-color: rgb(138, 138, 232);
+    border: 5px;
+    border-radius: 12px;
+    padding: 7px;
+    margin: 2px;
+}
+/*About Me*/
+.AboutMe{
+    background-color: white;
+    border-radius: 25px;
+    padding: 15px 30px;
+    margin: 20px;
+}
+.AboutMe h2{
+    color:  rgb(49, 49, 160);
+    border-bottom: 1px solid gray;
+    padding: 5px;
+}
+.AboutMe p{
+    padding: 0 10px;
+}
+.text{
+    display: inline-block;
+    
+}
+.AboutMe img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.AboutMe span{
+    color: rgb(49, 49, 160);
+}
+.AboutMe button{
+    padding: 8px 16px;
+    color:  white;
+    background-color: rgb(49, 49, 160);
+    border: none;
+    border-radius: 7px;
+}
+
+/*Skills*/
+.MySkills{
+    background-color: white;
+    border-radius: 20px;
+    padding: 15px 30px;
+    margin: 20px;
+}
+.MySkills h2{
+    border-bottom: 1px solid gray;
+    color: rgb(49, 49, 160);
+    padding: 5px;
+}
+.skillss{
+    background-color: rgb(214, 212, 209);
+    border: 1px solid gray;
+    padding:10px;
+    margin: 10px;
+    border-radius: 20px;
+    display: inline-block;
+    
+}
+.skillss h3{
+    color: rgb(42, 42, 175);
+}
+
+/*Contact Me*/
+.ContactMe{
+    background-color:  rgb(60, 60, 145);
+    border-radius: 20px;
+    padding: 15px 30px;
+    margin: 20px;
+}
+.ContactMe h2{
+    padding: 5px;
+    border-bottom: 1px solid gray;
+    color:white;
+}
+.ContactMe p{
+    color: white;
+}
+.ContactMe a{
+    padding: 10px;
+    border-radius: 7px;
+}
+.ContactMe button{
+    background-color: rgb(138, 138, 232);
+    border: 10px;
+    border-radius: 5px;
+    padding: 7px;
+}
+
+/*Experience*/
+
+.Experience{
+    background-color: white;
+    border-radius: 20px;
+    padding: 15px 30px;
+    margin: 20px;
+}
+.Experience h2{
+    color: rgb(49, 49, 160);
+    border-bottom: 1px solid gray;
+    padding: 5px;
+}
+.exper img{
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+}
+.exper{
+    background-color: rgb(214, 212, 209);
+    padding: 15px 30px;
+    margin: 20px;
+    border-radius: 25px;
+    border-left:5px solid rgb(49, 49, 160);
+    
+}
+.img-exper{
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+.text-exper{
+    display: inline-block;
+    padding: 0 10px;
+}
+.text-exper span{
+    color: rgb(49, 49, 160);
+}
+
+
+/*footer*/
+.footer{
+    background-color:  rgb(2, 2, 78);
+    border-radius: 20px;
+    padding: 15px 30px;
+    margin: 20px;
+    text-align: center;
+    color: white;
+}
+.footer span{
+    color: rgb(138, 138, 232);
+}
